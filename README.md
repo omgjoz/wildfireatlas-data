@@ -1,6 +1,11 @@
 # Wildfire Atlas data
 
-Online map data for Wildfire Atlas, served as PMTiles from https://omgjoz.github.io/wildfireatlas-data/. The files are split near longitude -100 into west and east.
+Online map data for Wildfire Atlas, served as PMTiles from https://omgjoz.github.io/wildfireatlas-data/. The files are split near longitude -100 into west and east. The eastern boundaries are further split near latitude 37 into north and south.
+
+- `data/atlas-places-us-west.pmtiles` and `data/atlas-places-us-east.pmtiles`: places, zoom 10 to 14.
+- `data/atlas-boundaries-us-west.pmtiles`, `data/atlas-boundaries-us-east-north.pmtiles` and `data/atlas-boundaries-us-east-south.pmtiles`: boundaries and labels, with full detail through zoom 13.
+
+To use the data, add all five files as sources with the same style layers for each region.
 
 ## Sources
 
